@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hot Beans Courses</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background:#f6dfeb;
+      color:#4d2345;
+    }
+
+    /* HEADER */
+
+    header{
+      background:#e6bfd0;
+      padding:25px 40px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      gap:20px;
+    }
+
+    .logo{
+      width:80px;
+      height:80px;
+      border-radius:50%;
+      background:white;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-size:14px;
+      font-weight:bold;
+      color:#8e1975;
+      text-align:center;
+    }
+
+    header h1{
+      color:#8e1975;
+      font-size:60px;
+    }
+
+    /* NAVBAR */
+
+    nav{
+      background:#ea8fbe;
+      padding:18px;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 25px;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#6a124f;
+    }
+
+    /* HERO */
+
+    .hero{
+      width:80%;
+      margin:40px auto;
+      position:relative;
+    }
+
+    .hero img{
+      width:100%;
+      border-radius:20px;
+      height:550px;
+      object-fit:cover;
+    }
+
+    .hero-text{
+      position:absolute;
+      top:50%;
+      left:50%;
+      transform:translate(-50%, -50%);
+      color:white;
+      text-align:center;
+      width:80%;
+    }
+
+    .hero-text h2{
+      font-size:65px;
+      margin-bottom:20px;
+    }
+
+    .hero-text p{
+      font-size:22px;
+    }
+
+    /* SECTION TITLES */
+
+    .section-title{
+      text-align:center;
+      margin-top:80px;
+      margin-bottom:60px;
+    }
+
+    .section-title h2{
+      font-size:60px;
+      color:#9a4b87;
+      margin-bottom:10px;
+    }
+
+    .section-title p{
+      font-size:18px;
+    }
+
+    /* COURSES */
+
+    .courses{
+      width:85%;
+      margin:auto;
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));
+      gap:35px;
+    }
+
+    .course-card{
+      background:#f8eef4;
+      border-radius:20px;
+      padding:35px;
+      transition:0.3s;
+      box-shadow:0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    .course-card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    .course-card h3{
+      color:#7a2f66;
+      margin-bottom:15px;
+      font-size:28px;
+    }
+
+    .course-card p{
+      margin-bottom:20px;
+      line-height:1.7;
+    }
+
+    .tag{
+      background:#d68db1;
+      color:white;
+      padding:8px 16px;
+      border-radius:30px;
+      display:inline-block;
+      margin-bottom:20px;
+      font-size:14px;
+    }
+
+    .btn{
+      display:inline-block;
+      background:#bb6b98;
+      color:white;
+      text-decoration:none;
+      padding:12px 24px;
+      border-radius:30px;
+      transition:0.3s;
+      font-weight:600;
+    }
+
+    .btn:hover{
+      background:#8f3b70;
+    }
+
+    /* FEATURES */
+
+    .features{
+      width:85%;
+      margin:80px auto;
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+      gap:30px;
+    }
+
+    .feature-box{
+      background:#f8eef4;
+      padding:35px;
+      border-radius:20px;
+      text-align:center;
+    }
+
+    .feature-box h4{
+      margin:15px 0;
+      color:#7a2f66;
+      font-size:24px;
+    }
+
+    /* STATS */
+
+    .stats{
+      display:flex;
+      justify-content:center;
+      gap:100px;
+      flex-wrap:wrap;
+      margin:80px 0;
+      text-align:center;
+    }
+
+    .stats h3{
+      font-size:50px;
+      color:#9d4d88;
+    }
+
+    .stats p{
+      font-size:18px;
+    }
+
+    /* FOOTER */
+
+    footer{
+      background:#e69fc5;
+      color:white;
+      text-align:center;
+      padding:30px;
+      margin-top:80px;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:900px){
+
+      header{
+        flex-direction:column;
+      }
+
+      header h1{
+        font-size:40px;
+        text-align:center;
+      }
+
+      .hero-text h2{
+        font-size:40px;
+      }
+
+      .hero-text p{
+        font-size:18px;
+      }
+
+      .section-title h2{
+        font-size:40px;
+      }
+
+      nav a{
+        display:inline-block;
+        margin:10px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <div class="logo">
+      HOT<br>BEANS
+    </div>
+
+    <h1>Hot Beans Website</h1>
+
+  </header>
+
+  <!-- NAVBAR -->
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about_us.html">About Us</a>
+    <a href="careers.html">Careers</a>
+    <a href="Courses.html">Courses</a>
+    <a href="projects.html">Projects</a>
+    <a href="sign_up.html">Apply now</a>
+  </nav>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1400&auto=format&fit=crop" alt="IT Courses">
+
+    <div class="hero-text">
+      <h2>Learn Modern IT Skills</h2>
+      <p>
+        Join our professional IT courses and become a future software developer.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- COURSES TITLE -->
+
+  <div class="section-title">
+    <h2>Popular IT Courses</h2>
+    <p>
+      Explore industry-focused courses designed for future developers and technology professionals.
+    </p>
+  </div>
+
+  <!-- COURSES -->
+
+  <section class="courses">
+
+    <div class="course-card">
+
+      <div class="tag">Beginner</div>
+
+      <h3>Web Development</h3>
+
+      <p>
+        Learn HTML, CSS, JavaScript, responsive design, and build modern professional websites.
+      </p>
+
+      <a href="#" class="btn">Enroll Now</a>
+
+    </div>
+
+    <div class="course-card">
+
+      <div class="tag">Popular</div>
+
+      <h3>Python Programming</h3>
+
+      <p>
+        Master Python fundamentals, automation, APIs, and real-world programming projects.
+      </p>
+
+      <a href="#" class="btn">Enroll Now</a>
+
+    </div>
+
+    <div class="course-card">
+
+      <div class="tag">Advanced</div>
+
+      <h3>Cyber Security</h3>
+
+      <p>
+        Learn ethical hacking, network security, encryption, and digital protection systems.
+      </p>
+
+      <a href="#" class="btn">Enroll Now</a>
+
+    </div>
+
+    <div class="course-card">
+
+      <div class="tag">Frontend</div>
+
+      <h3>React Development</h3>
+
+      <p>
+        Build interactive user interfaces and modern applications using React.js.
+      </p>
+
+      <a href="#" class="btn">Enroll Now</a>
+
+    </div>
+
+    <div class="course-card">
+
+      <div class="tag">Career Track</div>
+
+      <h3>Data Science</h3>
+
+      <p>
+        Learn data analysis, machine learning, and data visualization using Python.
+      </p>
+
+      <a href="#" class="btn">Enroll Now</a>
+
+    </div>
+
+    <div class="course-card">
+
+      <div class="tag">Cloud</div>
+
+      <h3>Cloud Computing</h3>
+
+      <p>
+        Study AWS, cloud deployment, virtualization, and scalable infrastructure solutions.
+      </p>
+
+      <a href="#" class="btn">Enroll Now</a>
+
+    </div>
+
+  </section>
+
+  <!-- FEATURES -->
+
+  <div class="section-title">
+    <h2>Why Choose Hot Beans?</h2>
+
+    <p>
+      We help students gain practical skills and prepare for successful careers in IT.
+    </p>
+  </div>
+
+  <section class="features">
+
+    <div class="feature-box">
+
+      <h4>💻 Real Projects</h4>
+
+      <p>
+        Build professional applications and gain practical experience.
+      </p>
+
+    </div>
+
+    <div class="feature-box">
+
+      <h4>🚀 Career Support</h4>
+
+      <p>
+        Improve your portfolio, CV, and interview skills with expert guidance.
+      </p>
+
+    </div>
+
+    <div class="feature-box">
+
+      <h4>🌐 Online Learning</h4>
+
+      <p>
+        Study anytime and anywhere with flexible online lessons.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- STATS -->
+
+  <section class="stats">
+
+    <div>
+      <h3>5000+</h3>
+      <p>Students</p>
+    </div>
+
+    <div>
+      <h3>25+</h3>
+      <p>IT Courses</p>
+    </div>
+
+    <div>
+      <h3>98%</h3>
+      <p>Student Satisfaction</p>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>
+      © 2026 Hot Beans Website | IT Courses & Developer Training
+    </p>
+
+  </footer>
+
+</body>
+</html>

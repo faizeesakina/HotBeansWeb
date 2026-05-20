@@ -1,0 +1,116 @@
+<section class="projects" id="projects">
+  <h2>Our Projects</h2>
+  <h3>Innovating Through Code</h3>
+  
+  <div class="project-list">
+    <div class="project">
+      <h4>Current Projects</h4>
+      <ul>
+        <li>HotBeans Web App – a collaborative platform for developers.</li>
+        <li>AI Assistant – a smart assistant for coding and task automation.</li>
+        <li>Mobile Learning App – teaches coding interactively to beginners.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <h4>Upcoming Projects</h4>
+      <ul>
+        <li>Cloud Dev Tools – set of developer tools hosted on the cloud.</li>
+        <li>Open Source Contributions – supporting community-driven software.</li>
+        <li>HotBeans AI Chatbot – enhancing customer support and user interaction.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <h4>Achievements & Goals</h4>
+      <ul>
+        <li>Launched the first HotBeans Web App with 1,000+ active users.</li>
+        <li>Goal: Expand AI Assistant to support multi-language coding suggestions.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Fixed button -->
+  <a href="index.html" class="join-btn">Join Our Projects</a>
+</section>
+
+<style>
+.projects {
+  background-color: #fce4f1;
+  padding: 60px 20px;
+  text-align: center;
+  animation: slideUp 1.5s ease-out;
+}
+
+.projects h2 {
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.projects h3 {
+  font-size: 30px;
+  margin-bottom: 40px;
+  line-height: 1.4;
+}
+
+.project-list {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.project {
+  background-color: #ffe4f5;
+  padding: 25px;
+  border-radius: 15px;
+  width: 300px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
+}
+
+.project h4 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.project ul {
+  list-style-type: disc;
+  text-align: left;
+  padding-left: 20px;
+  font-size: 18px;
+}
+
+.join-btn {
+  background-color: rgb(224, 166, 198);
+  color: white;
+  font-size: 28px;
+  padding: 15px 40px;
+  border: none;
+  border-radius: 15px;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.join-btn:hover {
+  background-color: rgb(200, 140, 180);
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .project-list {
+    flex-direction: column;
+    align-items: center;
+  }
+  .project {
+    width: 90%;
+  }
+}
+</style>

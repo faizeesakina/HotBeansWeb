@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apply Now - Hot Beans</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background:#f6dfeb;
+      color:#4d2345;
+    }
+
+    /* HEADER */
+
+    header{
+      background:#e6bfd0;
+      padding:25px 40px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      gap:20px;
+    }
+
+    .logo{
+      width:80px;
+      height:80px;
+      border-radius:50%;
+      background:white;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-size:14px;
+      font-weight:bold;
+      color:#8e1975;
+      text-align:center;
+    }
+
+    header h1{
+      color:#8e1975;
+      font-size:55px;
+    }
+
+    /* NAVBAR */
+
+    nav{
+      background:#ea8fbe;
+      padding:18px;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 25px;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#6a124f;
+    }
+
+    /* APPLY SECTION */
+
+    .apply-section{
+      width:85%;
+      max-width:900px;
+      margin:80px auto;
+      background:#f8eef4;
+      padding:50px;
+      border-radius:25px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .apply-title{
+      text-align:center;
+      margin-bottom:40px;
+    }
+
+    .apply-title h2{
+      font-size:55px;
+      color:#9a4b87;
+      margin-bottom:10px;
+    }
+
+    .apply-title p{
+      font-size:18px;
+    }
+
+    form{
+      display:flex;
+      flex-direction:column;
+      gap:25px;
+    }
+
+    .input-box{
+      display:flex;
+      flex-direction:column;
+    }
+
+    .input-box label{
+      margin-bottom:8px;
+      font-weight:600;
+      color:#7a2f66;
+    }
+
+    .input-box input,
+    .input-box select,
+    .input-box textarea{
+      padding:15px;
+      border:none;
+      border-radius:15px;
+      background:white;
+      font-size:16px;
+      outline:none;
+    }
+
+    textarea{
+      resize:none;
+      height:150px;
+    }
+
+    .submit-btn{
+      background:#bb6b98;
+      color:white;
+      border:none;
+      padding:15px;
+      border-radius:30px;
+      font-size:18px;
+      font-weight:600;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .submit-btn:hover{
+      background:#8f3b70;
+    }
+
+    footer{
+      background:#e69fc5;
+      color:white;
+      text-align:center;
+      padding:30px;
+      margin-top:80px;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:768px){
+
+      header{
+        flex-direction:column;
+      }
+
+      header h1{
+        font-size:38px;
+        text-align:center;
+      }
+
+      .apply-title h2{
+        font-size:40px;
+      }
+
+      nav a{
+        display:inline-block;
+        margin:10px;
+      }
+
+      .apply-section{
+        padding:30px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <div class="logo">
+      HOT<br>BEANS
+    </div>
+
+    <h1>Hot Beans Website</h1>
+
+  </header>
+
+  <!-- NAVIGATION -->
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about_us.html">About Us</a>
+    <a href="careers.html">Careers</a>
+    <a href="Courses.html">Courses</a>
+    <a href="projects.html">Projects</a>
+    <a href="sign_up.html">Apply now</a>
+  </nav>
+
+  <!-- APPLY FORM -->
+
+  <section class="apply-section">
+
+    <div class="apply-title">
+
+      <h2>Apply Now</h2>
+
+      <p>
+        Start your journey with Hot Beans and apply for your dream IT career today.
+      </p>
+
+    </div>
+
+    <form>
+
+      <div class="input-box">
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="input-box">
+        <label>Email Address</label>
+        <input type="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="input-box">
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter your phone number" required>
+      </div>
+
+      <div class="input-box">
+        <label>Select Position</label>
+
+        <select required>
+
+          <option value="">Choose a role</option>
+
+          <option>Front-End Developer</option>
+
+          <option>Back-End Developer</option>
+
+          <option>Full-Stack Developer</option>
+
+          <option>DevOps Engineer</option>
+
+          <option>QA Engineer</option>
+
+        </select>
+
+      </div>
+
+      <div class="input-box">
+        <label>Upload CV</label>
+        <input type="file">
+      </div>
+
+      <div class="input-box">
+        <label>Why do you want to join Hot Beans?</label>
+
+        <textarea placeholder="Write your message here..."></textarea>
+
+      </div>
+
+      <button type="submit" class="submit-btn">
+        Submit Application
+      </button>
+
+    </form>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>
+      © 2026 Hot Beans Website | Careers & IT Opportunities
+    </p>
+
+  </footer>
+
+</body>
+</html>

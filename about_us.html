@@ -1,0 +1,167 @@
+<section class="about-us" id="about-us">
+  <div class="about-container">
+
+    <h2>About Hot Beans</h2>
+    <h3>Join Our Team of Passionate Developers!</h3>
+
+    <p>
+      Hot Beans is a community of creative and skilled software developers who love solving problems with technology. 
+      We work on exciting projects across web, mobile, and AI, and we are always looking for talented developers to grow with us.
+    </p>
+
+    <!-- Feature Highlights -->
+    <div class="features">
+      <div class="feature-card">
+        💻 <h4>Modern Tech</h4>
+        <p>Work with cutting-edge tools in web, mobile, and AI.</p>
+      </div>
+
+      <div class="feature-card">
+        🚀 <h4>Career Growth</h4>
+        <p>Learn, improve, and grow with experienced developers.</p>
+      </div>
+
+      <div class="feature-card">
+        🌍 <h4>Real Impact</h4>
+        <p>Build projects that make a difference in the real world.</p>
+      </div>
+    </div>
+
+    <!-- Stats Section -->
+    <div class="stats">
+      <div><span>50+</span><p>Developers</p></div>
+      <div><span>100+</span><p>Projects</p></div>
+      <div><span>10+</span><p>Technologies</p></div>
+    </div>
+
+    <!-- Buttons -->
+    <div class="buttons">
+      <a href="index.html" class="btn primary">See Open Positions</a>
+      <a href="#" class="btn secondary">Learn More</a>
+    </div>
+
+  </div>
+</section>
+
+<style>
+/* Background with gradient */
+.about-us {
+  background: linear-gradient(135deg, #ffe6f5, #f3d1e8);
+  padding: 100px 20px;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Container */
+.about-container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* Headings */
+.about-us h2 {
+  font-size: 55px;
+  color: #b478a0;
+  margin-bottom: 10px;
+}
+
+.about-us h3 {
+  font-size: 28px;
+  color: #7a3c64;
+  margin-bottom: 25px;
+}
+
+.about-us p {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+/* Feature Cards */
+.features {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  width: 250px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+.stats div span {
+  font-size: 30px;
+  font-weight: bold;
+  color: #b478a0;
+}
+
+.stats div p {
+  font-size: 16px;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  padding: 15px 35px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+/* Primary Button */
+.primary {
+  background-color: #e0a6c6;
+  color: white;
+}
+
+.primary:hover {
+  background-color: #c88cb3;
+  transform: scale(1.05);
+}
+
+/* Secondary Button */
+.secondary {
+  border: 2px solid #b478a0;
+  color: #b478a0;
+}
+
+.secondary:hover {
+  background-color: #b478a0;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-us h2 { font-size: 38px; }
+  .about-us h3 { font-size: 22px; }
+  .features { flex-direction: column; align-items: center; }
+  .stats { flex-direction: column; gap: 20px; }
+  .buttons { flex-direction: column; }
+}
+</style>

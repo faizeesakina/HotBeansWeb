@@ -1,0 +1,203 @@
+<section class="careers" id="careers">
+  <div class="careers-container">
+
+    <h2>Careers at Hot Beans</h2>
+    <h3>Explore Exciting Software Developer Opportunities</h3>
+
+    <p>
+      Join our growing team and work on cutting-edge web, mobile, and AI projects.
+    </p>
+
+    <!-- Filter Buttons -->
+    <div class="filters">
+      <button onclick="filterJobs('all')">All</button>
+      <button onclick="filterJobs('frontend')">Front-End</button>
+      <button onclick="filterJobs('backend')">Back-End</button>
+      <button onclick="filterJobs('fullstack')">Full-Stack</button>
+    </div>
+
+    <!-- Job Cards -->
+    <div class="jobs">
+
+      <div class="job-card frontend">
+        <h4>Front-End Developer</h4>
+        <p>UI/UX, animations, and modern frameworks.</p>
+        <span>$70k - $110k</span>
+        <button>Apply</button>
+      </div>
+
+      <div class="job-card backend">
+        <h4>Back-End Developer</h4>
+        <p>APIs, databases, and server logic.</p>
+        <span>$75k - $120k</span>
+        <button>Apply</button>
+      </div>
+
+      <div class="job-card fullstack">
+        <h4>Full-Stack Developer</h4>
+        <p>End-to-end application development.</p>
+        <span>$80k - $130k</span>
+        <button>Apply</button>
+      </div>
+
+      <div class="job-card">
+        <h4>DevOps Engineer</h4>
+        <p>CI/CD, cloud infrastructure, deployments.</p>
+        <span>$85k - $140k</span>
+        <button>Apply</button>
+      </div>
+
+      <div class="job-card">
+        <h4>QA Engineer</h4>
+        <p>Testing and quality assurance.</p>
+        <span>$65k - $100k</span>
+        <button>Apply</button>
+      </div>
+
+    </div>
+
+    <!-- CTA -->
+    <a href="index.html" class="apply-btn">Apply Now</a>
+
+  </div>
+</section>
+
+<style>
+/* Background */
+.careers {
+  background: linear-gradient(135deg, #f5dcf5, #eec9e6);
+  padding: 100px 20px;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.careers-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Headings */
+.careers h2 {
+  font-size: 50px;
+  color: #b478a0;
+}
+
+.careers h3 {
+  font-size: 26px;
+  color: #7a3c64;
+  margin-bottom: 20px;
+}
+
+.careers p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+/* Filters */
+.filters {
+  margin-bottom: 30px;
+}
+
+.filters button {
+  margin: 5px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #e0a6c6;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.filters button:hover {
+  background: #c88cb3;
+}
+
+/* Job Cards */
+.jobs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.job-card {
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(10px);
+  width: 260px;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: left;
+  transition: 0.3s;
+}
+
+.job-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.job-card h4 {
+  margin-bottom: 10px;
+  color: #7a3c64;
+}
+
+.job-card span {
+  display: block;
+  margin: 10px 0;
+  font-weight: bold;
+  color: #b478a0;
+}
+
+/* Apply Button inside card */
+.job-card button {
+  background: #b478a0;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.job-card button:hover {
+  background: #9c5f88;
+}
+
+/* Main CTA */
+.apply-btn {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 15px 40px;
+  background: #e0a6c6;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.apply-btn:hover {
+  background: #c88cb3;
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .jobs {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+</style>
+
+<script>
+function filterJobs(category) {
+  const jobs = document.querySelectorAll('.job-card');
+
+  jobs.forEach(job => {
+    if (category === 'all') {
+      job.style.display = 'block';
+    } else {
+      job.style.display = job.classList.contains(category) ? 'block' : 'none';
+    }
+  });
+}
+</script>>
